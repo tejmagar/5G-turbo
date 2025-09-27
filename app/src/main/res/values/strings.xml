@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">5G Turbo</string>
+    <string name="settings">Settings</string>
+    <string name="app_label">5G Turbo</string>
+    <string name="app_title">Force or Boost 5G Network</string>
+    <string name="network_icon">network_icon</string>
+    <string name="help_description">SWITCH 5G NETWORK MODE</string>
+
+    <string name="connecting_to_the_server">Connecting to the server…</string>
+    <string name="server">Select server</string>
+    <string name="restart">Restart</string>
+    <string name="download">Download</string>
+    <string name="upload">Upload</string>
+    <string name="test_results">Test results</string>
+    <string name="router_admin">Router Admin</string>
+    <string name="descriptionoflogo">5G Turbo - Force or Boost 5G Network</string>
+    <string name="testingpseed">Speed Test</string>
+
+    <string name="loading">Loading…</string>
+    <string name="about_network">About Network</string>
+    <string name="about_network_description">Check your internet info and ISP details</string>
+    <string name="item_new">New</string>
+    <string name="traceroute">Traceroute</string>
+    <string name="traceroute_description">See how your data travels through internet</string>
+    <string name="hint_web">google.com</string>
+    <string name="online">Online</string>
+    <string name="date">Date</string>
+    <string name="wifi">WiFi</string>
+    <string name="mobile">Mobile</string>
+    <string name="total">Total</string>
+    <string name="clear_data_usage">Clear data usage</string>
+    <string name="scanning">Scanning</string>
+    <string name="warning">WARNING</string>
+    <string name="remind_me_after_30_minutes">Remind me after 30 minutes</string>
+    <string name="data_usage_banner">ca-app-pub-1197828219943411/9659889283</string>
+    <string name="device_details_banner">ca-app-pub-1197828219943411/9659889283</string>
+    <string name="traceroute_banner">ca-app-pub-1197828219943411/3103053947</string>
+    <string name="main_native_advanced">ca-app-pub-1197828219943411/9659889283</string>
+    <string name="app_open">ca-app-pub-1197828219943411/2688120974</string>
+
+</resources>
